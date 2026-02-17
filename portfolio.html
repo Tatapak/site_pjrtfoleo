@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT-Компания | Портфолио</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <h2>IT-Компания</h2>
+                </div>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">О компании</a></li>
+                        <li class="nav__item"><a href="services.html" class="nav__link">Услуги</a></li>
+                        <li class="nav__item"><a href="portfolio.html" class="nav__link active">Портфолио</a></li>
+                        <li class="nav__item"><a href="blog.html" class="nav__link">Блог</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="burger">
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main">
+        <!-- Портфолио -->
+        <section class="portfolio-page">
+            <div class="container">
+                <h1 class="page-title" data-aos="fade-up">Наши работы</h1>
+                <div class="portfolio-page__intro" data-aos="fade-up">
+                    <p>Здесь представлены некоторые из наших лучших проектов. Каждый проект - это результат тщательной работы, креативного подхода и технического мастерства нашей команды.</p>
+                </div>
+                
+                <div class="portfolio__filter" data-aos="fade-up">
+                    <button class="filter-btn active" data-filter="all">Все проекты</button>
+                    <button class="filter-btn" data-filter="web">Веб-разработка</button>
+                    <button class="filter-btn" data-filter="mobile">Мобильные приложения</button>
+                    <button class="filter-btn" data-filter="design">Дизайн</button>
+                </div>
+                
+                <div class="portfolio__inner">
+                    <!-- Проект 1 -->
+                    <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                        <div class="portfolio-item__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">E-commerce платформа</h3>
+                            <p class="portfolio-item__text">Современная платформа для онлайн-торговли с интеграцией платежных систем и систем управления складом.</p>
+                            <div class="portfolio-item__tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Проект 2 -->
+                    <div class="portfolio-item" data-category="mobile" data-aos="fade-up" data-aos-delay="200">
+                        <div class="portfolio-item__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Фитнес-приложение</h3>
+                            <p class="portfolio-item__text">Мобильное приложение для трекинга фитнес-активности с персонализированными программами тренировок.</p>
+                            <div class="portfolio-item__tags">
+                                <span class="tag">React Native</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">Redux</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Проект 3 -->
+                    <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="300">
+                        <div class="portfolio-item__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Корпоративный портал</h3>
+                            <p class="portfolio-item__text">Интранет-платформа для крупной корпорации с системой управления документами и внутренними коммуникациями.</p>
+                            <div class="portfolio-item__tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Проект 4 -->
+                    <div class="portfolio-item" data-category="design" data-aos="fade-up" data-aos-delay="400">
+                        <div class="portfolio-item__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Брендинг FinTech стартапа</h3>
+                            <p class="portfolio-item__text">Полный брендинг для финтех-стартапа, включая логотип, фирменные цвета, типографику и брендбук.</p>
+                            <div class="portfolio-item__tags">
+                                <span class="tag">Branding</span>
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Illustrator</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Проект 5 -->
+                    <div class="portfolio-item" data-category="mobile" data-aos="fade-up" data-aos-delay="500">
+                        <div class="portfolio-item__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Приложение для доставки еды</h3>
+                            <p class="portfolio-item__text">Мобильное приложение для заказа еды с геолокацией, системой оплаты и реальными отзывами.</p>
+                            <div class="portfolio-item__tags">
+                                <span class="tag">Flutter</span>
+                                <span class="tag">Dart</span>
+                                <span class="tag">Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Проект 6 -->
+                    <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="600">
+                        <div class="portfolio-item__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Платформа для онлайн-обучения</h3>
+                            <p class="portfolio-item__text">Интерактивная платформа для дистанционного обучения с системой тестирования и видеоконференций.</p>
+                            <div class="portfolio-item__tags">
+                                <span class="tag">Angular</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">WebRTC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-page__cta" data-aos="fade-up">
+                    <h2>Хотите такой же проект?</h2>
+                    <p>Расскажите нам о вашем проекте, и мы предложим лучшее решение для его реализации.</p>
+                    <a href="contacts.html" class="btn btn--primary">Обсудить проект</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__col">
+                    <h3 class="footer__title">IT-Компания</h3>
+                    <p class="footer__text">Создаем инновационные решения для бизнеса с 2010 года.</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__nav">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="portfolio.html">Портфолио</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="contacts">
+                        <li>📧 info@it-company.com</li>
+                        <li>📞 +7 (XXX) XXX-XX-XX</li>
+                        <li>📍 г. Москва, ул. Примерная, 1</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 IT-Компания. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключение библиотеки AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>
